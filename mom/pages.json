@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "记账"
+      }
+    },
+    {
+      "path": "pages/manage/manage",
+      "style": {
+        "navigationBarTitleText": "管理"
+      }
+    },
+    {
+      "path": "pages/add-record/add-record",
+      "style": {
+        "navigationBarTitleText": "新增流水"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#0E63FF",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "fontSize": "18px",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "记账"
+      },
+      {
+        "pagePath": "pages/manage/manage",
+        "text": "管理"
+      }
+    ]
+  }
+}

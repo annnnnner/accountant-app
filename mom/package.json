@@ -1,0 +1,19 @@
+{
+  "name": "mom-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build -p h5",
+    "dev:mp-weixin": "uni -p mp-weixin"
+  },
+  "dependencies": {
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.18",
+    "@dcloudio/uni-app": "^3.0.0-4020920241118001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-4020920241118001",
+    "vite": "^5.2.8"
+  }
+}

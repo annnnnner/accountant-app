@@ -1,0 +1,44 @@
+{
+    "name" : "妈妈的记账本",
+    "appid" : "__UNI__EA7DF74",
+    "description" : "妈妈手艺活记账 App",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "transformPx" : false,
+    "app-plus" : {
+        "usingComponents" : true,
+        "distribute" : {
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.RECORD_AUDIO\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+                    "<uses-permission android:name=\"android.permission.INTERNET\"/>"
+                ]
+            },
+            "sdkConfigs" : {
+                "share" : {}
+            },
+            "ios" : {
+                "dSYMs" : false
+            }
+        },
+        "modules" : {
+            "Fingerprint" : {},
+            "Bluetooth" : {},
+            "Contacts" : {},
+            "Record" : {},
+            "SQLite" : {}
+        }
+    },
+    "h5" : {
+        "title" : "妈妈记账",
+        "router" : {
+            "mode" : "hash"
+        }
+    },
+    "mp-weixin" : {
+        "appid" : ""
+    },
+    "vueVersion" : "3"
+}
